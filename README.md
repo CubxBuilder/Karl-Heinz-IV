@@ -8,7 +8,7 @@ Karl Heinz ist ein Discord-Bot, der für einen Caps-Lock-Schutz und oder eine Na
 ### Funktionen für Server-Administratoren
 **Nachtruhe**:
 - Zeit
-- Sätze
+- Sätze\n
 **Caps-Schutz**:
 - Prozentsatz der Caps
 - Timeouts
