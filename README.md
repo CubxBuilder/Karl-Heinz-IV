@@ -1,1 +1,1 @@
-# <img src=„http://212.132.113.65:3000/icon.png“ style=„align“>
+# <img src="icon.png" width="50" valign="middle" alt="Karl-Heinz-IV Icon">&nbsp; Karl Heinz IV.
